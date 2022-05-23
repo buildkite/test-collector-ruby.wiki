@@ -4,7 +4,7 @@ We renamed the gem to `Buildkite::Collector`, there are few changes to make to u
 
 #### File location changes
 
-Change `require ` to ``
+Change `require ` statement of the gem:
 
 ```diff
 - require "rspec/buildkite/analytics"
