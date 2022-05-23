@@ -31,10 +31,10 @@ Additionally, add `artifacts_path` to your pipeline configuration to make the lo
 
 ### Quiet the Test Environment
 
-To silent `Buildkite::Collector` logging in your test environment, set the log level to `FATAL`:
+To silent `Buildkite::Collector` logging in your test environment, set the log level to `ERROR` or `FATAL`:
 
 ```ruby
-Buildkite::Collector.logger.level = Logger::FATAL
+Buildkite::Collector.logger.level = Logger::ERROR
 ```
 
 ### Disable logs
