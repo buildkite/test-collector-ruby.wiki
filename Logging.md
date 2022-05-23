@@ -39,7 +39,7 @@ Buildkite::Collector.logger.level = Logger::ERROR
 
 ### Disable logs
 
-Send the logs to `/dev/null`:
+Simply send the logs to `/dev/null`:
 
 ```ruby
 Buildkite::Collector.logger = Buildkite::Collector::Logger.new("/dev/null")
