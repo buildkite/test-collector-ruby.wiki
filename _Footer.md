@@ -1,1 +1,1 @@
-[[Home]] | [[Environment Variables]] | [[Logging]] | [[Upgrading]]
+[[Home]] | [[Logging]] | [[Upgrading]]
