@@ -1,4 +1,4 @@
-`Buildkite::Collector` uses a custom logger that prints process and thread information in the logs:
+`Buildkite::Collector` uses a custom logger that prints process and thread information in the logs to help with debug:
 
 ```
 # UTC Timestamp -------------- Process - Thread - Message
@@ -14,7 +14,7 @@
 
 If you want to turn on debugging for `Buildkite::Collector`, you can change the log level to `Logger::DEBUG` by:
 
-- Set `BUILDKITE_ANALYTICS_DEBUG_ENABLED` environment variable
+- Set `BUILDKITE_ANALYTICS_DEBUG_ENABLED` environment variable to any value
 - Set `$DEBUG` flag to a truthy value
 - Change the log level of `Buildkite::Collector.logger`
   ```ruby
