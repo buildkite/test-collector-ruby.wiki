@@ -24,7 +24,7 @@ If you want to turn on debugging for `Buildkite::Collector`, you can change the 
 ### Logs to file
 
 ```ruby
-Buildkite::Collector.logger = Buildkite::Collector::Logger.new("logs/buildkite-analytics-collector.log")
+Buildkite::Collector.logger = Buildkite::Collector::Logger.new("log/buildkite-analytics-collector.log")
 ```
 
 Additionally, add `artifacts_path: logs/buildkite-analytics-collector.log` to your pipeline configuration to make it available as Build artifact, [learn more](https://buildkite.com/docs/pipelines/artifacts).
