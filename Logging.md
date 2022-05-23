@@ -1,0 +1,42 @@
+```
+# UTC Timestamp -------------- Process - Thread - Message
+2022-05-23T05:37:06.002995000Z pid=27241 tid=7060 DEBUG: added 12345678-1234-1234-1234-123456781234 to send queue
+```
+
+- `pid`: `Process.pid`
+- `tid`: `Thread.current.object_id`
+
+`Buildkite::Collector` uses Ruby’s [Logger] library and log level defaults to `Logger::WARN` and logs to `$stderr`.
+
+You can change the log level to `Logger::DEBUG` by
+
+- Set `BUILDKITE_ANALYTICS_DEBUG_ENABLED` environment variable
+- Set `$DEBUG` flag to a truthy value
+- Change the log level of `Buildkite::Collector.logger`
+  ```ruby
+  Buildkite::Collector.logger.level = ::Logger::DEBUG
+  ```
+
+### Logs to file
+
+```ruby
+Buildkite::Collector.logger = Buildkite::Collector::Logger.new("logs/buildkite-analytics-collector.log")
+```
+
+Additionally, add `artifacts_path: logs/buildkite-analytics-collector.log` to your pipeline configuration to make it available as Build artifact, [learn more](https://buildkite.com/docs/pipelines/artifacts).
+
+### Quiet the Test Environment
+
+To silent `Buildkite::Collector` logging in your test environment, set the log level to `FATAL`:
+
+```ruby
+Buildkite::Collector.logger.level = Logger::FATAL
+```
+
+### Disable logs
+
+Send the logs to `/dev/null`:
+
+```ruby
+Buildkite::Collector.logger = Buildkite::Collector::Logger.new("/dev/null")
+```
