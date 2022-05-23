@@ -1,3 +1,5 @@
+`Buildkite::Collector` uses a custom logger that prints process and thread information in the logs:
+
 ```
 # UTC Timestamp -------------- Process - Thread - Message
 2022-05-23T05:37:06.002995000Z pid=27241 tid=7060 DEBUG: added 12345678-1234-1234-1234-123456781234 to send queue
