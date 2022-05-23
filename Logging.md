@@ -6,7 +6,7 @@
 - `pid`: `Process.pid`
 - `tid`: `Thread.current.object_id`
 
-`Buildkite::Collector` uses Ruby’s [Logger] library and log level defaults to `Logger::WARN` and logs to `$stderr`.
+`Buildkite::Collector` uses Ruby’s [Logger](http://www.ruby-doc.org/stdlib/libdoc/logger/rdoc/Logger.html) library and log level defaults to `Logger::WARN` and logs to `$stderr`.
 
 You can change the log level to `Logger::DEBUG` by
 
