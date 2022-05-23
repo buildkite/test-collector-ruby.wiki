@@ -27,7 +27,7 @@ If you want to turn on debugging for `Buildkite::Collector`, you can change the 
 Buildkite::Collector.logger = Buildkite::Collector::Logger.new("log/buildkite-analytics-collector.log")
 ```
 
-Additionally, add `artifacts_path: logs/buildkite-analytics-collector.log` to your pipeline configuration to make the log available as a Build artifact, [learn more about using Buildkite artifacts](https://buildkite.com/docs/pipelines/artifacts).
+Additionally, add `artifacts_path` to your pipeline configuration to make the log available as a Build artifact, [learn more about using Buildkite artifacts](https://buildkite.com/docs/pipelines/artifacts).
 
 ### Quiet the Test Environment
 
