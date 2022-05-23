@@ -10,7 +10,7 @@
 
 `Buildkite::Collector` uses Ruby’s [Logger](http://www.ruby-doc.org/stdlib/libdoc/logger/rdoc/Logger.html) library and log level defaults to `Logger::WARN` and logs to `$stderr`.
 
-### Change the log level
+### Changing the log level
 
 If you want to turn on debugging for `Buildkite::Collector`, you can change the log level to `Logger::DEBUG` by:
 
@@ -21,7 +21,7 @@ If you want to turn on debugging for `Buildkite::Collector`, you can change the 
   Buildkite::Collector.logger.level = ::Logger::DEBUG
   ```
 
-### Logs to file
+### Logging to file
 
 ```ruby
 Buildkite::Collector.logger = Buildkite::Collector::Logger.new("log/buildkite-analytics-collector.log")
@@ -29,7 +29,7 @@ Buildkite::Collector.logger = Buildkite::Collector::Logger.new("log/buildkite-an
 
 Additionally, add `artifacts_path` to your pipeline configuration to make the log available as a Build artifact, [learn more about using Buildkite artifacts](https://buildkite.com/docs/pipelines/artifacts).
 
-### Quiet the Test Environment
+### Quieting the Test Environment
 
 To silent `Buildkite::Collector` logging in your test environment, set the log level to `ERROR` or `FATAL`:
 
@@ -37,7 +37,7 @@ To silent `Buildkite::Collector` logging in your test environment, set the log l
 Buildkite::Collector.logger.level = Logger::ERROR
 ```
 
-### Disable logs
+### Disabling logs
 
 Simply send the logs to `/dev/null`:
 
