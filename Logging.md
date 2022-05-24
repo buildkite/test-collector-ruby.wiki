@@ -10,7 +10,7 @@
 
 `Buildkite::Collector` uses Ruby’s [Logger](http://www.ruby-doc.org/stdlib/libdoc/logger/rdoc/Logger.html) library and log level defaults to `Logger::WARN` and logs to `$stderr`.
 
-### Changing the log level
+### Turning on debug mode
 
 If you want to turn on debugging for `Buildkite::Collector`, you can change the log level to `Logger::DEBUG` by:
 
