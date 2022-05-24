@@ -9,7 +9,7 @@ This release has breaking changes.
 * We renamed the gem to `Buildkite::Collector` from `RSpec::Buildkite::Analytics`.
 * Added logging support
 * Added Minitest support
-* Supports Rails >= 5.2
+* Supports Rails `>= 5.2, < 8`
 
 ### Upgrade
 
