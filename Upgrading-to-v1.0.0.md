@@ -46,7 +46,7 @@ Change the `require ` statement of the gem:
 
 #### Logging Changes
 
-Logging has been added. By default it emits warning from `WARN` level and by default a Rails app’s test environment will emit all logs beyond `DEBUG` level. To silent the logs from `Buildkite::Collector`, set the log level to `ERROR`.
+Logging has been added. By default it emits warning from `WARN` level. Rails’s default log level is `DEBUG` in all environments. To silent logs from `Buildkite::Collector`, set the log level to `ERROR`.
 
 ```ruby
 Buildkite::Collector.logger.level = Logger::ERROR
