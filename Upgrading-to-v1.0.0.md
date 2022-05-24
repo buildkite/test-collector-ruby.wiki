@@ -35,14 +35,7 @@ Change the `require ` statement of the gem:
 
 `RSpec::Buildkite::Analytics` replaced by `Buildkite::Collector`:
 
-
-```diff
-- RSpec::Buildkite::Analytics.configure(
-+ Buildkite::Collector.configure(
-  token: ENV["BUILDKITE_ANALYTICS_TOKEN"],
-)
-
-```
+E.g. `RSpec::Buildkite::Analytics.annotate`, `RSpec::Buildkite::Analytics.configure`
 
 #### Logging Changes
 
