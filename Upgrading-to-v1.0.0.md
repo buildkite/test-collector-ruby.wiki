@@ -4,13 +4,23 @@ Buildkite Collector v1.0.0 contains some breaking changes. It also adds support 
 
 ### What's New
 
-* This release has breaking changes: We renamed the gem to `Buildkite::Collector`.
+This release has breaking changes.
+
+* We renamed the gem to `Buildkite::Collector` from `RSpec::Buildkite::Analytics`.
 * Added logging support
 * Added Minitest support
 
+### Upgrade
+
+Change this at your `Gemfile`:
+
+```ruby
+gem "buildkite-collector", "< 2"
+```
+
 #### File location changes
 
-Change `require ` statement of the gem:
+Change the `require ` statement of the gem:
 
 ```diff
 - require "rspec/buildkite/analytics"
@@ -19,11 +29,20 @@ Change `require ` statement of the gem:
 
 #### API Changes
 
-`RSpec::Buildkite::Analytics` replaced by `Buildkite::Collector`
+`RSpec::Buildkite::Analytics` replaced by `Buildkite::Collector`:
+
+
+```diff
+- RSpec::Buildkite::Analytics.configure(
++ Buildkite::Collector.configure(
+  token: ENV["BUILDKITE_ANALYTICS_TOKEN"],
+)
+
+```
 
 #### Logging Changes
 
-Logging has been added. By default it emits warning from `WARN` level which Rails app’s test environment will emit all logs beyond `DEBUG` level, to silent the logs from `Buildkite::Collector`, set the log level:
+Logging has been added. By default it emits warning from `WARN` level and by default a Rails app’s test environment will emit all logs beyond `DEBUG` level. To silent the logs from `Buildkite::Collector`, set the log level to `ERROR`.
 
 ```ruby
 Buildkite::Collector.logger.level = Logger::ERROR
