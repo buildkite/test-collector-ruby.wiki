@@ -13,11 +13,14 @@ This release has breaking changes.
 
 ### Upgrade
 
-Change this at your `Gemfile`:
+- Change this at your `Gemfile`
 
-```ruby
-gem "buildkite-collector", "< 2"
-```
+  ```ruby
+  gem "buildkite-collector", "< 2"
+  ```
+
+- Make following changes
+- Run your tests and fix any error
 
 #### File location changes
 
