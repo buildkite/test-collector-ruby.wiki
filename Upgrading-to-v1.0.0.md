@@ -19,7 +19,7 @@ This release has breaking changes.
   gem "buildkite-collector", "< 2"
   ```
 
-- Make following changes
+- Make changes described below
 - Run your tests and fix any error
 
 #### File location changes
