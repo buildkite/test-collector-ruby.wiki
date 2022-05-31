@@ -16,7 +16,7 @@ This release has breaking changes.
 - Change this at your `Gemfile`
 
   ```ruby
-  gem "buildkite-collector", "< 2"
+  gem "buildkite-test-collector", "< 2"
   ```
 
 - Make changes described below
@@ -28,7 +28,7 @@ Change the `require ` statement of the gem:
 
 ```diff
 - require "rspec/buildkite/analytics"
-+ require "buildkite/collector"
++ require "buildkite/test/collector"
 ```
 
 #### API Changes
