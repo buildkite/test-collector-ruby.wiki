@@ -1,4 +1,4 @@
-`Buildkite::Collector` uses a custom logger that prints process and thread information in the logs to help with debug:
+`Buildkite::TestCollector` uses a custom logger that prints process and thread information in the logs to help with debug:
 
 ```
 # UTC Timestamp -------------- Process - Thread - Message
