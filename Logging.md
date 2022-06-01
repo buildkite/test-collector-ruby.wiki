@@ -8,33 +8,33 @@
 - `pid`: `Process.pid`
 - `tid`: `Thread.current.object_id`
 
-`Buildkite::Collector` uses Ruby’s [Logger](http://www.ruby-doc.org/stdlib/libdoc/logger/rdoc/Logger.html) library and log level defaults to `Logger::WARN` and logs to `$stderr`.
+`Buildkite::TestCollector` uses Ruby’s [Logger](http://www.ruby-doc.org/stdlib/libdoc/logger/rdoc/Logger.html) library and log level defaults to `Logger::WARN` and logs to `$stderr`.
 
 ### Turning on debug mode
 
-If you want to turn on debugging for `Buildkite::Collector`, you can change the log level to `Logger::DEBUG` by:
+If you want to turn on debugging for `Buildkite::TestCollector`, you can change the log level to `Logger::DEBUG` by:
 
 - Set `BUILDKITE_ANALYTICS_DEBUG_ENABLED` environment variable to any value
 - Set `$DEBUG` flag to a truthy value
-- Change the log level of `Buildkite::Collector.logger`
+- Change the log level of `Buildkite::TestCollector.logger`
   ```ruby
-  Buildkite::Collector.logger.level = ::Logger::DEBUG
+  Buildkite::TestCollector.logger.level = ::Logger::DEBUG
   ```
 
 ### Logging to file
 
 ```ruby
-Buildkite::Collector.logger = Buildkite::Collector::Logger.new("log/buildkite-analytics-collector.log")
+Buildkite::TestCollector.logger = Buildkite::TestCollector::Logger.new("log/buildkite-analytics-collector.log")
 ```
 
 Additionally, add `artifacts_path` to your pipeline configuration to make the log available as a Build artifact, [learn more about using Buildkite artifacts](https://buildkite.com/docs/pipelines/artifacts).
 
 ### Quieting the Test Environment
 
-To silent `Buildkite::Collector` logging in your test environment, set the log level to `ERROR` or `FATAL`:
+To silent `Buildkite::TestCollector` logging in your test environment, set the log level to `ERROR` or `FATAL`:
 
 ```ruby
-Buildkite::Collector.logger.level = Logger::ERROR
+Buildkite::TestCollector.logger.level = Logger::ERROR
 ```
 
 ### Disabling logs
@@ -42,5 +42,5 @@ Buildkite::Collector.logger.level = Logger::ERROR
 Simply send the logs to `/dev/null`:
 
 ```ruby
-Buildkite::Collector.logger = Buildkite::Collector::Logger.new("/dev/null")
+Buildkite::TestCollector.logger = Buildkite::TestCollector::Logger.new("/dev/null")
 ```
