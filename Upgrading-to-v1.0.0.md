@@ -36,7 +36,11 @@ Change the `require ` statement of the gem:
 
 `RSpec::Buildkite::Analytics` replaced by `Buildkite::TestCollector`:
 
-E.g. `RSpec::Buildkite::Analytics.annotate`, `RSpec::Buildkite::Analytics.configure`
+```ruby
+Buildkite::TestCollector.configure(hook: :rspec)
+```
+
+and replace all occurrences of `RSpec::Buildkite::Analytics.annotate` with `Buildkite::TestCollector.annotate`.
 
 #### Logging Changes
 
@@ -52,8 +56,3 @@ Buildkite::TestCollector.logger.level = Logger::ERROR
 Buildkite::TestCollector.configure(hook: :minitest)
 ```
 
-#### RSpec Support
-
-```ruby
-Buildkite::TestCollector.configure(hook: :rspec)
-```
