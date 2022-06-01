@@ -10,7 +10,7 @@ This release has breaking changes.
 * Added Logging support
 * Added Minitest support
 * Supports Rails `>= 5.2, < 8`
-* Tokens will be read from `ENV["BUILDKITE_ANALYTICS_TOKEN"] automatically. Set it [securely](https://buildkite.com/docs/pipelines/secrets) (link to Buildkite for example) on your CI environment.
+* Tokens will be read from `ENV["BUILDKITE_ANALYTICS_TOKEN"]` automatically. Set it [securely](https://buildkite.com/docs/pipelines/secrets) (link to Buildkite for example) on your CI environment.
 
 ### Upgrade
 
