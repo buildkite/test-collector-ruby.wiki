@@ -10,6 +10,7 @@ This release has breaking changes.
 * Added Logging support
 * Added Minitest support
 * Supports Rails `>= 5.2, < 8`
+* Tokens will be read from `ENV["BUILDKITE_ANALYTICS_TOKEN"] automatically. Set it [securely](https://buildkite.com/docs/pipelines/secrets) (link to Buildkite for example) on your CI environment.
 
 ### Upgrade
 
@@ -43,4 +44,16 @@ Logging has been added. By default it emits warning from `WARN` level. Rails’s
 
 ```ruby
 Buildkite::TestCollector.logger.level = Logger::ERROR
+```
+
+#### Minitest Support
+
+```ruby
+Buildkite::TestCollector.configure(hook: :minitest)
+```
+
+#### RSpec Support
+
+```ruby
+Buildkite::TestCollector.configure(hook: :rspec)
 ```
